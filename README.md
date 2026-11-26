@@ -17,7 +17,7 @@ A shared rule set for Flutter, Rust desktop, web frontends, and backend integrat
 | Supabase | The backend rules plus [Supabase](supabase.mdc) |
 | Browser frontend | [Web Frontend](web-frontend.mdc) for HTML/webview stacks, or [Flutter](flutter.mdc) and applicable browser guidance for Flutter Web |
 
-[Engineering Quality](engineering-quality.mdc) and [Architecture and State](architecture-and-state.mdc) cover implementation across stacks. For UI work, also read [Design System](mandatory-design.mdc) and [Interaction and UX](interaction-ux.mdc). [English Comments](english-comments-only.mdc) and [Git Commits](git-commits.mdc) cover source comments and commit messages. The full task-to-rule map lives in [the entry point](rules.mdc).
+[Engineering Quality](engineering-quality.mdc), [Architecture and State](architecture-and-state.mdc), and [Clean Main](clean-main.mdc) cover implementation and entry-point structure across stacks. For UI work, also read [Design System](mandatory-design.mdc) and [Interaction and UX](interaction-ux.mdc). [English Comments](english-comments-only.mdc) and [Git Commits](git-commits.mdc) cover source comments and commit messages. The full task-to-rule map lives in [the entry point](rules.mdc).
 
 For example, a Flutter desktop feature backed by Supabase uses the Flutter, desktop, design, UX, and backend rules together. Its verification can include keyboard and resize behavior in the packaged app, expired sessions, and authorization for the affected Supabase resources.
 

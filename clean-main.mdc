@@ -1,0 +1,15 @@
+---
+description: Use when creating, editing, or wiring main files, app entry points, startup bootstrap, dependency injection, global providers, root app shells, or flavor targets
+alwaysApply: false
+---
+
+# Clean Main
+
+- Keep the entry file (`lib/main.dart`, `src/main.rs`, `main.ts`/`main.tsx`, and flavor entry points) limited to minimal startup handoff: calling a dedicated bootstrap function and launching the root application. Keep screens, widgets, business logic, models, route tables, theme definitions, constants, and general helpers out of `main`.
+- Move runtime setup (framework bindings, environment loading, logging, crash reporting, local storage, SDK or plugin init, FFI bridges, and desktop window configuration) into a dedicated bootstrap or startup module. Centralize top-level error boundaries (`FlutterError.onError`, `PlatformDispatcher.instance.onError`, `runZonedGuarded`, panic hooks, or unhandled-rejection handlers) inside that bootstrap boundary.
+- Split startup work into small, ordered initializers instead of one monolithic setup function. Run only prerequisites required for the first frame before launch, and defer non-critical, heavy, or account-scoped initialization until after first render or on demand.
+- Place the root application shell (`MaterialApp`/`CupertinoApp`, router shell, or root desktop/web view) in its own module (such as `app.dart`), separate from both `main` and bootstrap logic. Keep the root shell declarative by delegating themes, routing, localization config, and global overlay, toast, or auth builders to dedicated files.
+- Extract dependency registration and root state wiring (`MultiBlocProvider`, `MultiRepositoryProvider`, `ProviderScope` overrides, service locators, or app state containers) into dedicated DI or provider modules. Keep root-level providers strictly for app-wide state and scope feature state to the routes or features that own it; see [Architecture and state](architecture-and-state.mdc).
+- Keep lifecycle observers, auth or session streams, deep-link and notification routers, connectivity monitors, and window or tray listeners in dedicated coordinator services or shell wrappers with explicit disposal, never as loose top-level subscriptions or inline callbacks in `main`.
+- For multiple environments or flavors (`main_dev.dart`, `main_staging.dart`, `main_prod.dart`, or per-target entry files), pass a typed configuration into the shared bootstrap function with zero duplicated initialization logic.
+- Never append new inline SDK setup, providers, routes, listeners, or platform handlers directly to `main` during feature work; register them in the owning bootstrap, DI, router, or feature module. When touching an already crowded `main`, extract the modified concern into its focused module rather than growing `main` further.

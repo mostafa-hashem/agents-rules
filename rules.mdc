@@ -14,6 +14,7 @@ Read the applicable files below from the same directory as this rule before impl
 | Work | Read |
 | --- | --- |
 | Implementation and verification | [Engineering quality](engineering-quality.mdc), [Architecture and state](architecture-and-state.mdc) |
+| App entry points, startup, DI, or main files | [Clean main](clean-main.mdc) |
 | Any user interface | [Design system](mandatory-design.mdc), [Interaction UX](interaction-ux.mdc) |
 | API, auth, storage, cache, realtime, or backend work | [Backend integration](backend-integration.mdc), [Data sync and security](data-sync-and-security.mdc) |
 | Supabase integration or database changes | [Supabase](supabase.mdc) in addition to the backend rules |

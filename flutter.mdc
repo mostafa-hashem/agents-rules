@@ -5,7 +5,7 @@ alwaysApply: false
 
 # Flutter
 
-- Follow the existing state management and feature layout. Keep widgets declarative, scope rebuilds with selectors or equivalent, and use stable keys and lazy builders for large collections.
+- Follow the existing state management and feature layout, and keep `main.dart` minimal per [Clean main](clean-main.mdc). Keep widgets declarative, scope rebuilds with selectors or equivalent, and use stable keys and lazy builders for large collections.
 - Reuse the project's field, dialog, image, navigation, and feedback wrappers. Use semantic theme colors and shared typography. Use logical pixels and layout constraints for responsiveness and respect system text scaling. Avoid introducing ScreenUtil scaling into feature UI.
 - When the project supplies semantic color extensions or a unified icon pack, use them throughout feature UI. Avoid fixed-height wrappers around primary text and keep decorative badges from intercepting pointer input.
 - Use generated localizations or the project's localization wrapper. Use directional layout and script-aware content direction for user text. Verify mixed Arabic and Latin input with real text.
