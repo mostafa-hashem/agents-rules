@@ -10,4 +10,10 @@ alwaysApply: false
 - For browser sessions, follow provider guidance for cookie flags, refresh, and request forgery protections. For webviews, apply the host's security and bridge rules. Keep untrusted content out of privileged contexts.
 - Use semantic HTML, visible keyboard focus, shared design tokens, and locale-aware formatting. Use `dir="auto"` where suitable for user-generated text. Support touch and pointer input where applicable.
 - Escape or sanitize untrusted HTML with the established rendering path. Keep long-running work off the main thread when it causes responsiveness problems; maintain protocol compatibility across clients using the same backend.
-- Run relevant lint, type, build, and browser tests. Verify behavior in the webview runtime when bundled in a desktop app.
+
+## Visual design and browser review
+
+- For a new page or a redesign, identify the audience, primary task, and visual hierarchy. Inspect the current page and relevant references for a redesign. Build from the project's design system and use a consistent grid, typography, and spacing.
+- On landing and marketing pages, use specific copy that tells readers what the product does and what they can do next. Use authentic product views or suitable imagery when it clarifies the subject. Prefer project assets, and check reuse rights and attribution for third-party assets.
+- Use motion to communicate a state change or support the task. Keep content and controls usable with reduced motion.
+- Run relevant lint, type, build, and browser tests. For visible changes, inspect the rendered page at representative narrow and wide sizes and exercise the affected interactions. Check readability, clipping or overflow, and keyboard access. Verify behavior in the webview runtime when bundled in a desktop app.

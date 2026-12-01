@@ -1,0 +1,28 @@
+---
+description: Use for backend diagrams that explain service boundaries, API or auth flows, data pipelines, database relationships, jobs, or state transitions
+alwaysApply: false
+---
+
+# Backend Diagrams
+
+Draw a diagram when requested or when it would clarify a material design decision, cross-service flow, or failure path. Scope it to the question and the intended reader.
+
+| What to explain | Diagram type |
+| --- | --- |
+| Services, deployment, external systems, and trust boundaries | Architecture |
+| API requests, auth, webhooks, and asynchronous handoffs in time order | Sequence |
+| Jobs, branching, retries, and recovery steps | Workflow |
+| Data sources, transformations, storage, and consumers | Data flow |
+| Tables, keys, and cardinality | Entity relationship (ERD) |
+| Allowed transitions and terminal states | State or lifecycle |
+
+## Trace the behavior
+
+- For an existing system, follow the relevant routes, handlers, service calls, job consumers, migrations, or deployment configuration. Use the code and configuration to confirm each significant relationship. Label the scope and distinguish verified behavior, proposed behavior, and open questions.
+- Label the direction and purpose of key connections. Include trust boundaries, asynchronous steps, and failure or retry paths where they affect the answer. For an ERD, confirm keys, cardinality, and optionality against schema constraints.
+- Keep source references near the diagram when they help the reader verify it. Keep sensitive details local and omit credentials, production payloads, and personal data from the artifact.
+
+## Choose and verify the output
+
+- Honor the requested output format. For a maintained reference, follow the repository's documentation and diagram conventions. Use Mermaid when no format is specified and the project has no convention. Check syntax, labels, and the direction of the main paths with an available renderer. Report when rendering could not be checked.
+- For interactive HTML, use the project's renderer or [Archify](https://github.com/tt-a1i/archify). For Archify, follow the [skill instructions](https://github.com/tt-a1i/archify/blob/main/archify/SKILL.md) for the selected type, keep the editable candidate JSON, and run `finalize` to validate and render the HTML. Review the result for readability and include the source and HTML when handing it over. If an interactive renderer is unavailable, provide a Mermaid draft and report that the interactive output is pending.

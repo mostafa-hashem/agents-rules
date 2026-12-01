@@ -5,6 +5,8 @@ alwaysApply: false
 
 # Backend Integration
 
+Use [Backend diagrams](backend-diagrams.mdc) when asked for a diagram or when a visual would clarify a material change to service boundaries, request flow, data relationships, or state transitions.
+
 ## Contracts and boundaries
 
 - Follow the existing API or SDK contract. For new capabilities, agree on request, response, and error shapes and document compatibility for shipped clients. Validate external data at boundaries and convert it into typed application models.

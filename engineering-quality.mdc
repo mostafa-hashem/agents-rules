@@ -5,6 +5,14 @@ alwaysApply: false
 
 # Engineering Quality
 
+## Scope and reuse
+
+- Trace the affected entry points, callers, and failure paths before editing. For a bug, follow its cause to the code that owns the behavior and fix it there.
+- Choose the smallest complete change that fits the repository. Look for an existing component, helper, or service first, then for a standard library or platform feature, then for a dependency already in use. Add code, dependencies, or abstractions when the task needs them.
+- Cover the affected callers, contracts, and fixtures. Preserve compatibility, data integrity, validation, error handling, security, and accessibility while simplifying implementation.
+
+## Implementation and verification
+
 - Follow the repository's formatting, naming, tooling, and dependency conventions. Keep the diff focused and use the version and features supported by the project's toolchain.
 - Validate untrusted inputs at boundaries. Handle expected failures explicitly, retain diagnostic context for unexpected failures, and use the project's structured logger with redaction.
 - Give tasks, subscriptions, timers, controllers, and resources a clear owner. Cancel or dispose them with that owner. Guard against stale responses and handle errors from background tasks. Load expensive resources on demand when appropriate.

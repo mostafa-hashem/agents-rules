@@ -17,6 +17,7 @@ Read the applicable files below from the same directory as this rule before impl
 | App entry points, startup, DI, or main files | [Clean main](clean-main.mdc) |
 | Any user interface | [Design system](mandatory-design.mdc), [Interaction UX](interaction-ux.mdc) |
 | API, auth, storage, cache, realtime, or backend work | [Backend integration](backend-integration.mdc), [Data sync and security](data-sync-and-security.mdc) |
+| A requested backend diagram or a backend design that needs a visual explanation of boundaries, request paths, data, or state | [Backend diagrams](backend-diagrams.mdc) |
 | Supabase integration or database changes | [Supabase](supabase.mdc) in addition to the backend rules |
 | Any Flutter target | [Flutter](flutter.mdc) |
 | Flutter on Android or iOS | [Flutter mobile](mobile-flutter.mdc) |
