@@ -1,0 +1,9 @@
+# macOS metadata & AppleDouble files
+._*
+.DS_Store
+.AppleDouble
+.LSOverride
+.Spotlight-V100
+.Trashes
+.fseventsd
+__MACOSX/
